@@ -69,6 +69,7 @@ def list_issues(
 
     total = query.count()
 
+    # Pages are 1-indexed; subtract 1 before multiplying so page=1 starts at offset 0.
     skip = (page - 1) * page_size
     items = query.order_by(models.Issue.created_at.desc()).offset(skip).limit(page_size).all()
 
