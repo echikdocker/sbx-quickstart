@@ -465,6 +465,8 @@ independently. Watch them from a third terminal:
 When both are done, review each branch and open PRs (make sure you are in `~/sbx-quickstart`:
 
 ```bash
+gh repo set-default
+
 git diff main..add-search
 git diff main..add-notif
 
